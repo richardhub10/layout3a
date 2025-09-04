@@ -9,7 +9,7 @@ function App() {
   return (
     <div className="container">
 
-      <div className="header">Header</div>
+      <div className="header">Richard Ken Magat </div>
 
       <div className="main">
 
@@ -25,12 +25,12 @@ function App() {
 
       </div>
 
-      <div className="lower">
-        <div className="ri">Related Images</div>
-        <div className="rp">Related Posts</div>
+      <div class="lower">
+        <div class="ri">Related Images</div>
+        <div class="rp">Related Posts</div>
       </div>
 
-      <div class="footer">Footer</div>
+      <div class="footer">PCIT9 IT 3A </div>
     </div>
   )
 }
