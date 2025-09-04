@@ -30,7 +30,7 @@ function App() {
         <div class="rp">Related Posts</div>
       </div>
 
-      <div class="footer">PCIT9 IT 3A </div>
+      <div class="footer">PCIT9 IT3A </div>
     </div>
   )
 }
