@@ -1,0 +1,77 @@
+
+.container {
+  padding: 100px;
+}
+
+.header {
+  background-color: #53d5ea;
+  padding: 25px;
+  margin-bottom: 10px;
+}
+
+.main {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.left, .right {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.left {
+  flex: 2 
+}
+
+.hero {
+  background-color: #d7c6eb;
+  height: 200px; 
+  padding: 40px;
+}
+
+.sidebar {
+  background-color: #91c76e;
+  height: 260px;  
+  padding: 40px;
+}
+
+.right {
+  flex: 3; 
+}
+
+.main-content {
+  background-color: #f9c438;
+  height: 300px;  
+  padding: 50px;
+}
+
+.extra {
+  background-color: #939393;
+  height: 160px;  
+  padding: 40px;
+}
+
+.lower {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.ri {
+  flex: 3;
+  background-color: #2cb776;
+  padding: 60px;
+}
+
+.rp {
+  flex: 1;
+  background-color: #f8dcea;
+  padding: 60px;
+}
+
+.footer {
+  background-color: #fea501;
+  padding: 40px;
+}

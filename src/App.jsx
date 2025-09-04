@@ -1,0 +1,38 @@
+import { useState } from 'react'
+import reactLogo from './assets/react.svg'
+import viteLogo from '/vite.svg'
+import './App.css'
+
+function App() {
+
+
+  return (
+    <div className="container">
+
+      <div className="header">Header</div>
+
+      <div className="main">
+
+        <div className="left">
+          <div className="hero">Hero</div>
+          <div className="sidebar">Sidebar</div>
+        </div>
+
+        <div className="right">
+          <div className="main-content">Main Content</div>
+          <div className="extra">Extra Content</div>
+        </div>
+
+      </div>
+
+      <div className="lower">
+        <div className="ri">Related Images</div>
+        <div className="rp">Related Posts</div>
+      </div>
+
+      <div class="footer">Footer</div>
+    </div>
+  )
+}
+
+export default App
